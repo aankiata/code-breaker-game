@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Code Breaker – The Array Heist</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <h1>🔐 Code Breaker – The Array Heist</h1>
+
+  <div id="game-container">
+    <div id="array-display"></div>
+
+    <div id="controls">
+      <h2>Operations</h2>
+      <label>Index: <input type="number" id="indexInput" min="0" max="9"></label>
+      <label>Value: <input type="number" id="valueInput" min="0" max="9"></label>
+      <button onclick="insertAtIndex()">Insert</button>
+      <button onclick="deleteAtIndex()">Delete</button>
+      <br><br>
+      <label>Pattern: <input type="text" id="patternInput" placeholder="e.g. 2,1,4"></label>
+      <button onclick="searchPattern()">Search</button>
+      <button onclick="resetArray()">Reset</button>
+    </div>
+
+    <p id="feedback"></p>
+    <p id="timer"></p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
